@@ -2,123 +2,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="g20NCtRIJmTrQ7t6i0ktwlmhHVGDlT9QnzvB-JMC0qU" />
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="g20NCtRIJmTrQ7t6i0ktwlmhHVGDlT9QnzvB-JMC0qU" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#06060a">
-<title>QMARK EDIT</title>
+<meta name="description" content="QMARK EDIT - Creative Studio for photo and video editing. Download the Android app.">
+<title>QMARK EDIT | Creative Studio</title>
 
 <style>
-*{box-sizing:border-box}
-
-body{
- margin:0;
- background:#06060a;
- color:white;
- font-family:Arial,sans-serif;
- padding-bottom:85px
+* {
+  box-sizing: border-box;
 }
 
-header{
- padding:22px 20px;
- display:flex;
- align-items:center;
- gap:12px;
- border-bottom:1px solid #24202f
+html {
+  scroll-behavior: smooth;
 }
 
-.logo{
- width:45px;
- height:45px;
- border-radius:14px;
- background:linear-gradient(135deg,#a855f7,#c026d3);
- display:grid;
- place-items:center;
- font-size:27px;
- font-weight:bold
+body {
+  margin: 0;
+  background: #06060a;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-bottom: 85px;
 }
 
-header h2{margin:0;font-size:21px}
-header small{color:#aaa}
-
-main{
- padding:20px;
- max-width:600px;
- margin:auto
+header {
+  padding: 22px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #24202f;
 }
 
-.welcome{
- padding:25px 20px;
- border-radius:22px;
- background:linear-gradient(145deg,#211333,#100d19);
- border:1px solid #61368a;
- margin-top:15px
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#a855f7,#c026d3);
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  font-weight: bold;
 }
 
-.welcome small{color:#c084fc}
-h1{font-size:29px;margin:12px 0}
-p{color:#aaa;line-height:1.6}
-
-.download{
- display:block;
- text-align:center;
- text-decoration:none;
- color:white;
- font-weight:bold;
- padding:16px;
- margin-top:22px;
- border-radius:14px;
- background:linear-gradient(100deg,#9333ea,#c026d3)
+header h2 {
+  margin: 0;
+  font-size: 21px;
 }
 
-h3{margin-top:30px}
-
-.cards{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:13px
+header small {
+  color: #aaa;
 }
 
-.card{
- background:#111019;
- border:1px solid #292335;
- padding:20px 15px;
- border-radius:17px;
- min-height:110px
+main {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
 }
 
-.card span{font-size:25px}
-.card b{display:block;margin-top:12px}
-
-nav{
- position:fixed;
- bottom:0;
- left:0;
- right:0;
- display:flex;
- justify-content:space-around;
- background:#100e17;
- border-top:1px solid #30263b;
- padding:13px 4px
+.welcome {
+  padding: 25px 20px;
+  border-radius: 22px;
+  background: linear-gradient(145deg,#211333,#100d19);
+  border: 1px solid #61368a;
+  margin-top: 15px;
 }
 
-nav a{
- color:#aaa;
- text-decoration:none;
- font-size:11px;
- text-align:center
+.welcome small {
+  color: #c084fc;
 }
 
-nav a.active{color:#c084fc}
-nav span{display:block;font-size:20px;margin-bottom:5px}
+h1 {
+  font-size: 29px;
+  margin: 12px 0;
+}
 
-section{scroll-margin-top:15px}
+.welcome p {
+  color: #aaa;
+  line-height: 1.6;
+}
 
-footer{
- text-align:center;
- color:#777;
- font-size:12px;
- padding:30px
+.download {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 16px;
+  margin-top: 22px;
+  border-radius: 14px;
+  background: linear-gradient(100deg,#9333ea,#c026d3);
+}
+
+h3 {
+  margin-top: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.card {
+  background: #151322;
+  border: 1px solid #30263b;
+  border-radius: 16px;
+  padding: 18px 12px;
+}
+
+.card span {
+  font-size: 25px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  background: #100e17;
+  border-top: 1px solid #30263b;
+  padding: 13px 4px;
+  z-index: 10;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 11px;
+  text-align: center;
+}
+
+nav a.active {
+  color: #c084fc;
+}
+
+nav span {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+section {
+  scroll-margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 12px;
+  padding: 30px;
+}
+
+@media(max-width:360px) {
+  main {
+    padding: 14px;
+  }
+  h1 {
+    font-size: 25px;
+  }
 }
 </style>
 </head>
@@ -126,72 +178,92 @@ footer{
 <body>
 
 <header>
- <div class="logo">Q</div>
- <div>
-  <h2>QMARK EDIT</h2>
-  <small>Creative Studio · Version 1.2</small>
- </div>
+  <div class="logo">Q</div>
+  <div>
+    <h2>QMARK EDIT</h2>
+    <small>Creative Studio · Version 1.3</small>
+  </div>
 </header>
 
 <main>
 
 <section id="home" class="welcome">
- <small>WELCOME TO YOUR CREATIVE STUDIO</small>
- <h1>Create Without Limits.</h1>
- <p>Your creative space for photo and video editing.</p>
+  <small>WELCOME TO YOUR CREATIVE STUDIO</small>
+  <h1>Create Without Limits.</h1>
+  <p>Your creative space for photo and video editing.</p>
 
- <a class="download"
- href="https://github.com/samarth-qmark05/QMARK-EDIT-/releases/download/v1.3.0/QMARK-EDIT-v1.3.apk
- </a>
+  <a class="download"
+     href="https://github.com/samarth-qmark05/QMARK-EDIT-/releases/download/v1.3.0/QMARK-EDIT-v1.3.apk"
+     download>
+     DOWNLOAD APP ↓
+  </a>
 </section>
 
 <section id="projects">
- <h3>Explore Studio</h3>
- <div class="cards">
-  <div class="card"><span>▧</span><b>Photo Editor</b></div>
-  <div class="card"><span>▶</span><b>Video Editor</b></div>
-  <div class="card"><span>✦</span><b>Creative Effects</b></div>
-  <div class="card"><span>▦</span><b>Templates</b></div>
- </div>
+  <h3>Explore Studio</h3>
+  <div class="cards">
+    <div class="card">
+      <span>▧</span>
+      <b>Photo Editor</b>
+      <p>Edit and enhance your photos.</p>
+    </div>
+    <div class="card">
+      <span>▶</span>
+      <b>Video Editor</b>
+      <p>Create amazing video edits.</p>
+    </div>
+    <div class="card">
+      <span>✦</span>
+      <b>Creative Effects</b>
+      <p>Explore creative possibilities.</p>
+    </div>
+    <div class="card">
+      <span>▦</span>
+      <b>Templates</b>
+      <p>Discover creative templates.</p>
+    </div>
+  </div>
 </section>
 
 <section id="templates">
- <h3>Templates</h3>
- <div class="card">
-  <span>✧</span>
-  <b>Creative Templates</b>
-  <p>Explore your creativity with QMARK EDIT.</p>
- </div>
+  <h3>Templates</h3>
+  <div class="card">
+    <span>✧</span>
+    <b>Creative Templates</b>
+    <p>Explore your creativity with QMARK EDIT.</p>
+  </div>
 </section>
 
 <section id="fx">
- <h3>FX Studio</h3>
- <div class="card">
-  <span>⚡</span>
-  <b>Effects Studio</b>
-  <p>Discover creative possibilities.</p>
- </div>
+  <h3>FX Studio</h3>
+  <div class="card">
+    <span>⚡</span>
+    <b>Effects Studio</b>
+    <p>Discover creative possibilities.</p>
+  </div>
 </section>
 
 <section id="settings">
- <h3>Settings</h3>
- <div class="card">
-  <b>App Information</b>
-  <p>QMARK EDIT · Version 1.2</p>
-  <p>Official Android App</p>
- </div>
+  <h3>Settings</h3>
+  <div class="card">
+    <b>App Information</b>
+    <p>QMARK EDIT · Version 1.3</p>
+    <p>Official Android App</p>
+  </div>
 </section>
 
 </main>
 
-<footer>© 2026 QMARK EDIT · All Rights Reserved</footer>
+<footer>
+  © 2026 QMARK EDIT · All Rights Reserved
+</footer>
 
 <nav>
- <a class="active" href="#home"><span>⌂</span>Home</a>
- <a href="#projects"><span>▤</span>Projects</a>
- <a href="#templates"><span>▦</span>Templates</a>
- <a href="#fx"><span>✦</span>FX Studio</a>
- <a href="#settings"><span>⚙</span>Settings</a>
+  <a class="active" href="#home"><span>⌂</span>Home</a>
+  <a href="#projects"><span>▦</span>Projects</a>
+  <a href="#templates"><span>✧</span>Templates</a>
+  <a href="#fx"><span>⚡</span>FX Studio</a>
+  <a href="#settings"><span>⚙</span>Settings</a>
 </nav>
 
 </body>
